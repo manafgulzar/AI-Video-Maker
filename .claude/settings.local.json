@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pkill -f \"remotion studio\")",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(npm install:*)",
+      "Bash(curl -s http://localhost:3001)",
+      "Bash(curl -s http://localhost:3002)",
+      "Bash(python3:*)",
+      "Bash(ffmpeg -f lavfi -i anullsrc=r=44100:cl=mono -t 180 -q:a 9 -acodec libmp3lame \"/e/Pana 300/AI Video Maker/output/claude-code-video/public/audio/voiceover.wav\")",
+      "Bash(\"/e/Pana 300/AI:*)",
+      "Bash(__NEW_LINE_40e3b7cbf3283f71__ python3:*)",
+      "Bash(__NEW_LINE_b22b65c9af4dff79__ python3:*)",
+      "Read(//e/e/Pana 300/AI Video Maker/output/claude-code-video/public/audio/**)",
+      "Bash(mkdir -p \"/e/Pana 300/AI Video Maker/output/claude-code-video/public/audio\")",
+      "Read(//e/e/Pana 300/AI Video Maker/output/claude-code-video/public/**)",
+      "Bash(__NEW_LINE_adbf2100ed684b1a__ ls:*)",
+      "Bash(pip install:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
